@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <title>글쓰기</title>
+</head>
+<body>
+    <h1><a href="/">게시판</a></h1>
+    <h2>글쓰기</h2>
+    <form method="post" action="/posts/new">
+        <p>제목: <input type="text" name="title" required></p>
+        <p>내용:</p>
+        <textarea name="content" rows="10" cols="50" required></textarea>
+        <p><button type="submit">작성</button></p>
+    </form>
+</body>
+</html>
